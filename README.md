@@ -32,4 +32,4 @@ React | Python | Flask | Django | Machine Learning
 
 **Location:** Pune  
 **Open to:** Frontend / Full Stack Roles  
-**LinkedIn:** linkedin.com/in/aarti-patil-46634b241
+**LinkedIn:** https://linkedin.com/in/aarti-patil
